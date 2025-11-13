@@ -1,0 +1,5 @@
+{
+  "name": "Creative Image Assistant",
+  "description": "An image generation assistant that creates a creative image based on a user's text prompt using the Gemini API.",
+  "requestFramePermissions": []
+}
